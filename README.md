@@ -4,6 +4,16 @@
 
 ---
 
+## Vista del dashboard
+
+![Resumen](images/01_resumen.png)
+
+![Tendencias](images/02_tendencias.png)
+
+![Clima vs. calidad](images/03_clima_calidad.png)
+
+---
+
 ## Contexto y objetivo
 
 La calidad del agua de los ríos del Valle del Cauca es un tema de interés ambiental y de salud pública. Este proyecto parte de una pregunta concreta:
