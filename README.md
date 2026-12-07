@@ -6,11 +6,13 @@
 
 ## Vista del dashboard
 
-![Resumen](images/01_resumen.png)
+![Resumen](Imagenes/01_resumen.png)
 
-![Tendencias](images/02_tendencias.png)
+![Tendencias](Imagenes/02_tendencias.png)
 
-![Clima vs. calidad](images/03_clima_calidad.png)
+![Clima vs. calidad](Imagenes/03_clima_calidad.png)
+
+---
 
 ---
 
